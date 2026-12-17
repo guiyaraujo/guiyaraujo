@@ -15,16 +15,21 @@ Busco oportunidades como **desenvolvedor trainee/júnior**, em modelo remoto, h�
 
 ## Formação e cursos
 
-- Ensino Médio com Habilitação Profissional em Desenvolvimento de Sistemas
-- Programação em Python — SENAI
-- Web Designer – Front-End — SENAI
-- Fundamentos em Programação de Multiplataforma (Web e Mobile) — SENAI
+- Ensino Médio com Habilitação Profissional em Desenvolvimento de Sistemas — E.E. José Maria Matosinho (2021–2023)
+- Programação em Python, 80h — SENAI (2023)
+- Web Designer – Front-End, 180h — SENAI (2023)
+- Fundamentos em Programação de Multiplataforma (Web e Mobile), 120h — SENAI (2023)
 
 ## Experiência
 
-Atualmente trabalho com montagem SMT de placas de Celulares, atuando no input, forno de reflow, inspeção e testes. Também tenho experiência em usinagem com torno revólver, torno CNC e fresadora.
+**Operador de Produção I — Foxconn, Jundiaí (desde maio de 2025)**
+Montagem SMT de placas para iPhone, atuando no input, forno de reflow, inspeção e testes.
+
+**Auxiliar de Produção — ADJ (2024–2025)**
+Usinagem com torno revólver, torno CNC e fresadora.
 
 ## Contato
 
+- E-mail: guilherme4raujo05@gmail.com
 - LinkedIn: https://www.linkedin.com/in/guilherme-oliveira-aparecido
 - Campinas, São Paulo, Brasil
